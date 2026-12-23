@@ -1,0 +1,4 @@
+# Generated ROM builds and release artifacts
+/dist/
+/work/
+*.tmp.7z
